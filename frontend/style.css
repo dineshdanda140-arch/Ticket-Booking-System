@@ -1,0 +1,101 @@
+/* Background */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Glass Container */
+.container {
+    width: 420px;
+    padding: 25px;
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(12px);
+    box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+    color: white;
+    text-align: center;
+}
+
+/* Title */
+h1 {
+    margin-bottom: 20px;
+    font-size: 28px;
+}
+
+/* Inputs */
+input {
+    width: 90%;
+    padding: 12px;
+    margin: 10px 0;
+    border: none;
+    border-radius: 10px;
+    outline: none;
+    font-size: 14px;
+}
+
+/* Button */
+button {
+    width: 95%;
+    padding: 12px;
+    margin-top: 10px;
+    background: linear-gradient(45deg, #ff7eb3, #ff758c);
+    border: none;
+    color: white;
+    font-size: 16px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.05);
+    background: linear-gradient(45deg, #ff4e7a, #ff6a88);
+}
+
+/* Ticket Cards */
+.ticket {
+    background: rgba(255, 255, 255, 0.2);
+    margin-top: 12px;
+    padding: 12px;
+    border-radius: 10px;
+    text-align: left;
+    animation: fadeIn 0.5s ease-in-out;
+}
+
+/* Ticket text */
+.ticket p {
+    margin: 5px 0;
+}
+
+/* Scroll for tickets */
+#tickets {
+    max-height: 200px;
+    overflow-y: auto;
+}
+
+/* Scrollbar styling */
+#tickets::-webkit-scrollbar {
+    width: 6px;
+}
+
+#tickets::-webkit-scrollbar-thumb {
+    background: #fff;
+    border-radius: 10px;
+}
+
+/* Animation */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
